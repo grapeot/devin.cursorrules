@@ -47,6 +47,10 @@ Devin impressed many by acting like an intern who writes its own plan, updates t
 4.	Self-Evolution
 
    Whenever you correct the AI, it can update its "lessons learned" in .cursorrules. Over time, it accumulates project-specific knowledge and gets smarter with each iteration. It makes AI a coachable and coach-worthy partner.
+
+5.	Reusable Prompt Templates
+
+   We have reusable prompt templates for common development workflows in [doc/cursor-prompts/](./doc/cursor-prompts/). These can be referenced in Cursor using `@doc/cursor-prompts/filename.md` to load best practices and checklists for tasks like writing tests, debugging, code review, and creating PRs.
 	
 ## Usage
 
